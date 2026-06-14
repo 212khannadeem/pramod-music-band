@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pramodmusicband.com/sitemap.xml

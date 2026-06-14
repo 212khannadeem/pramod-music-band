@@ -1,0 +1,13 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="j" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD700" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#050505" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#090909" />
+  <rect width="1200" height="900" fill="url(#j)" />
+  <path d="M260 620C340 520 520 470 640 480C760 490 860 540 980 450" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.82" />
+  <circle cx="940" cy="210" r="110" fill="#fff" fill-opacity="0.14" />
+  <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-family="Cinzel, serif" font-size="58" fill="#FFFFFF">College Stage</text>
+</svg>

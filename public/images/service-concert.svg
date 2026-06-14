@@ -1,0 +1,13 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4AF37" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#050505" stop-opacity="0.88" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#050505" />
+  <rect width="1200" height="900" fill="url(#f)" />
+  <path d="M150 620C250 520 450 490 560 500C700 515 820 580 940 520" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity="0.82" />
+  <path d="M210 260C310 210 470 190 590 220C730 260 840 340 960 330" stroke="#FFD700" stroke-width="12" stroke-linecap="round" opacity="0.85" />
+  <text x="50%" y="57%" dominant-baseline="middle" text-anchor="middle" font-family="Cinzel, serif" font-size="66" fill="#FFFFFF">Live Concerts</text>
+</svg>

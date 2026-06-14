@@ -1,0 +1,13 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="i" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4AF37" stop-opacity="0.24" />
+      <stop offset="1" stop-color="#050505" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#050505" />
+  <rect width="1200" height="900" fill="url(#i)" />
+  <path d="M180 540C260 450 420 410 560 430C700 450 840 520 940 450" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.8" />
+  <circle cx="860" cy="180" r="100" fill="#FFD700" fill-opacity="0.15" />
+  <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-family="Cinzel, serif" font-size="58" fill="#FFFFFF">Corporate Showcase</text>
+</svg>

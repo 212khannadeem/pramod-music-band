@@ -1,0 +1,14 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4AF37" stop-opacity="0.4" />
+      <stop offset="1" stop-color="#050505" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#090909" />
+  <rect width="1200" height="900" fill="url(#a)" />
+  <path d="M250 220C220 260 180 420 260 510C340 600 520 620 640 560C760 500 900 420 940 260" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <circle cx="960" cy="210" r="80" fill="#fff" fill-opacity="0.16" />
+  <path d="M280 720C360 620 520 580 620 540C760 490 850 420 930 330" stroke="#FFD700" stroke-width="12" stroke-linecap="round" opacity="0.75" />
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Cinzel, serif" font-size="68" fill="#FFFFFF">Wedding Night</text>
+</svg>

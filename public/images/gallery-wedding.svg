@@ -1,0 +1,14 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4AF37" stop-opacity="0.26" />
+      <stop offset="1" stop-color="#050505" stop-opacity="0.92" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#0A0A0A" />
+  <rect width="1200" height="900" fill="url(#g)" />
+  <circle cx="280" cy="260" r="140" fill="#fff" fill-opacity="0.06" />
+  <circle cx="880" cy="330" r="170" fill="#FFD700" fill-opacity="0.14" />
+  <path d="M260 640C340 580 480 560 620 570C760 580 880 620 950 520" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.8" />
+  <text x="50%" y="57%" dominant-baseline="middle" text-anchor="middle" font-family="Cinzel, serif" font-size="58" fill="#FFFFFF">Wedding Moments</text>
+</svg>

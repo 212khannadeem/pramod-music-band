@@ -1,0 +1,13 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="e" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD700" stop-opacity="0.3" />
+      <stop offset="1" stop-color="#050505" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#090909" />
+  <rect width="1200" height="900" fill="url(#e)" />
+  <path d="M200 780C280 620 420 540 540 520C660 500 780 540 860 430C940 320 1020 260 1100 240" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.65" />
+  <circle cx="960" cy="180" r="90" fill="#FFD700" fill-opacity="0.18" />
+  <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" font-family="Cinzel, serif" font-size="62" fill="#FFFFFF">Destination Weddings</text>
+</svg>
