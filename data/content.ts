@@ -86,19 +86,24 @@ export const services = [
 
 export const featuredVideos = [
   {
-    title: "Bollywood Live Medley",
+    title: "Live Performance Highlight 1",
     type: "YouTube",
-    embedUrl: "https://www.youtube.com/embed/3FZUEbVj8D0"
+    embedUrl: "https://www.youtube.com/embed/zAT_h2Xjgtw"
   },
   {
-    title: "Kannada Celebration Performance",
+    title: "Live Performance Highlight 2",
     type: "YouTube",
-    embedUrl: "https://www.youtube.com/embed/2TFl4Q3JmPQ"
+    embedUrl: "https://www.youtube.com/embed/8CK1Ggc8_bA"
   },
   {
-    title: "Rock Fusion Festival Set",
+    title: "Live Performance Highlight 3",
     type: "YouTube",
-    embedUrl: "https://www.youtube.com/embed/Y7qfsYq7c7k"
+    embedUrl: "https://www.youtube.com/embed/aWblFSM0hLo"
+  },
+  {
+    title: "Live Performance Highlight 4",
+    type: "YouTube",
+    embedUrl: "https://www.youtube.com/embed/L3uBIXd1Rfc"
   }
 ];
 
